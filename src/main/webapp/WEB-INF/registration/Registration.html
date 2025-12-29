@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Registration </title>
+   <link rel="stylesheet" href = "Regisration.css">
+</head>
+<body>
+    <div class="registration-wrapper">
+        <!-- Header Section -->
+        <div class="header-section">
+            <div class="hospital-badge">
+                <span class="logo"></span>
+            </div>
+            <h1>Patient Registration Portal</h1>
+            <p>Join our smart healthcare system today</p>
+        </div>
+
+        <!-- Main Registration Container -->
+        <div class="registration-container">
+            <!-- Info Banner -->
+            <div class="info-banner">
+                <div class="info-item">
+                    <span class="icon"></span>
+                    <div class="label">Average Wait Time</div>
+                    <div class="value">15 Minutes</div>
+                </div>
+                <div class="info-item">
+                    <span class="icon"></span>
+                    <div class="label">Expert Doctors</div>
+                    <div class="value">50+ Specialists</div>
+                </div>
+                <div class="info-item">
+                    <span class="icon"></span>
+                    <div class="label">Smart Queue</div>
+                    <div class="value">Real-time Updates</div>
+                </div>
+                <div class="info-item">
+                    <span class="icon"></span>
+                    <div class="label">Patient Rating</div>
+                    <div class="value">4.8/5.0</div>
+                </div>
+            </div>
+
+            <!-- Form Content -->
+            <div class="form-content">
+                <div class="form-title">
+                    <h2>Create Your Account</h2>
+                    <p>Please fill in your details to register</p>
+                </div>
+
+                <form id="registrationForm">
+                    <div class="form-grid">
+                        <!-- Full Name -->
+                        <div class="form-group full-width">
+                            <label for="fullName">Full Name <span class="required">*</span></label>
+                            <div class="input-wrapper">
+                                <span class="icon"></span>
+                                <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="form-group">
+                            <label for="email">Email Address <span class="required">*</span></label>
+                            <div class="input-wrapper">
+                                <span class="icon"></span>
+                                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="form-group">
+                            <label for="phone">Phone Number <span class="required">*</span></label>
+                            <div class="input-wrapper">
+                                <span class="icon"></span>
+                                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required>
+                            </div>
+                        </div>
+
+                        <!-- Date of Birth -->
+                        <div class="form-group">
+                            <label for="dob">Date of Birth <span class="required">*</span></label>
+                            <div class="input-wrapper">
+                                <span class="icon"></span>
+                                <input type="date" id="dob" name="dob" required>
+                            </div>
+                        </div>
+
+                        <!-- Blood Group -->
+                        <div class="form-group">
+                            <label for="bloodGroup">Blood Group</label>
+                            <div class="input-wrapper">
+                                <span class="icon"></span>
+                                <select id="bloodGroup" name="bloodGroup">
+                                    <option value="">Select blood group</option>
+                                    <option value="A+">A+</option>
+                                    <option value="A-">A-</option>
+                                    <option value="B+">B+</option>
+                                    <option value="B-">B-</option>
+                                    <option value="O+">O+</option>
+                                    <option value="O-">O-</option>
+                                    <option value="AB+">AB+</option>
+                                    <option value="AB-">AB-</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Gender -->
+                        <div class="form-group full-width">
+                            <label>Gender <span class="required">*</span></label>
+                            <div class="gender-options">
+                                <div class="radio-card">
+                                    <input type="radio" name="gender" value="male" id="male" required>
+                                    <label for="male" class="radio-label">
+                                        <span class="emoji"></span>
+                                        <span>Male</span>
+                                    </label>
+                                </div>
+                                <div class="radio-card">
+                                    <input type="radio" name="gender" value="female" id="female" required>
+                                    <label for="female" class="radio-label">
+                                        <span class="emoji"></span>
+                                        <span>Female</span>
+                                    </label>
+                                </div>
+                                <div class="radio-card">
+                                    <input type="radio" name="gender" value="other" id="other">
+                                    <label for="other" class="radio-label">
+                                        <span class="emoji"></span>
+                                        <span>Other</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Address -->
+                        <div class="form-group full-width">
+                            <label for="address">Address <span class="required">*</span></label>
+                            <div class="input-wrapper">
+                                <span class="icon"></span>
+                                <input type="text" id="address" name="address" placeholder="Enter your full address" required>
+                            </div>
+                        </div>
+
+                        <!-- Password -->
+                        <div class="form-group">
+                            <label for="password">Password <span class="required">*</span></label>
+                            <div class="input-wrapper">
+                                <span class="icon"></span>
+                                <input type="password" id="password" name="password" placeholder="Create strong password" required minlength="8">
+                            </div>
+                            <div class="password-strength">
+                                <div class="strength-bar">
+                                    <div class="strength-fill" id="strengthFill"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Confirm Password -->
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm Password <span class="required">*</span></label>
+                            <div class="input-wrapper">
+                                <span class="icon"></span>
+                                <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Re-enter password" required minlength="8">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Terms and Conditions -->
+                    <div class="checkbox-wrapper">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">
+                            I agree to the <a href="#">Terms & Conditions</a>, <a href="#">Privacy Policy</a>, and consent to the processing of my medical information in accordance with HIPAA regulations.
+                        </label>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="btn-group">
+                        <button type="submit" class="submit-btn">
+                            Create Account 
+                        </button>
+                    </div>
+
+                    <!-- Divider -->
+                    <div class="divider">
+                        <span>OR</span>
+                    </div>
+
+                    <!-- Login Link -->
+                    <div class="login-link">
+                        Already have an account?<a href="#">Login here</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Password strength indicator
+        document.getElementById('password').addEventListener('input', function(e) {
+            const password = e.target.value;
+            const strengthFill = document.getElementById('strengthFill');
+            
+            let strength = 0;
+            if (password.length >= 8) strength += 25;
+            if (password.match(/[a-z]/)) strength += 25;
+            if (password.match(/[A-Z]/)) strength += 25;
+            if (password.match(/[0-9]/)) strength += 25;
+            
+            strengthFill.style.width = strength + '%';
+            
+            if (strength <= 25) {
+                strengthFill.style.background = '#dc3545';
+            } else if (strength <= 50) {
+                strengthFill.style.background = '#ffc107';
+            } else if (strength <= 75) {
+                strengthFill.style.background = '#17a2b8';
+            } else {
+                strengthFill.style.background = '#28a745';
+            }
+        });
+
+        // Form submission
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const password = document.getElementById('password').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+            
+            if (password !== confirmPassword) {
+                alert('❌ Passwords do not match! Please try again.');
+                return;
+            }
+            
+            // Form validation passed
+            alert('✅ Registration successful! Redirecting to dashboard...');
+            // Here you would send data to your Java backend
+            // Example: fetch('/api/register', { method: 'POST', body: formData })
+        });
+    </script>
+</body>
+</html>
